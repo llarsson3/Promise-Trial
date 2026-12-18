@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Guide for Writing Posts</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="This is a brief 50 character description of the post. This is a brief 50 character description of the post. This is a brief 50 character description of the post.">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+  <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+  <script src="/assets/js/functions.js"></script>
+</head>
+<body>
+
+<!-- HEADER & NAVIGATION -->
+<!-- Overlay for mobile -->
+<div class="overlay" id="myOverlay" onclick="closeSidebar()"></div>
+
+<nav class="sidebar" id="mySidebar">
+  <a href="javascript:void(0)" onclick="closeSidebar()" class="close-button">Close Menu</a>
+  <div class="sidebar-logo">
+    <a href="http://localhost:4000"><img src="http://localhost:4000/assets/images/logo.svg" alt="logo"></a>
+  </div>
+  <div class="bar-block">
+    
+      <a
+        href="/trial"
+        onclick="closeSidebar()"
+        class="bar-item ">
+        Trial
+      </a>
+    
+      <a
+        href="/updates"
+        onclick="closeSidebar()"
+        class="bar-item ">
+        Updates
+      </a>
+    
+      <a
+        href="/related_studies"
+        onclick="closeSidebar()"
+        class="bar-item ">
+        Related Studies
+      </a>
+    
+      <a
+        href="/team"
+        onclick="closeSidebar()"
+        class="bar-item ">
+        Team
+      </a>
+    
+      <a
+        href="/collaborators"
+        onclick="closeSidebar()"
+        class="bar-item ">
+        Collaborators
+      </a>
+    
+      <a
+        href="/capacity_strengthening"
+        onclick="closeSidebar()"
+        class="bar-item ">
+        Capacity Strengthening
+      </a>
+    
+      <a
+        href="/resources-publications"
+        onclick="closeSidebar()"
+        class="bar-item ">
+        Resources and Publications
+      </a>
+    
+  </div>
+</nav>
+
+<header class="header-top">
+  <button class="menu-toggle" onclick="openSidebar()">☰</button>
+  <a href="http://localhost:4000"><span class="header-title">PROMISE Trial</span></a>
+</header>
+
+
+<!-- MAIN CONTENT -->
+<main>
+
+<article class="post-content">
+<div class="post-wrapper">
+    <header class="page-header">
+        <h1>Guide for Writing Posts</h1>
+        <hr class="flourish">
+    </header>
+    <div class="post-metadata">
+        <span class="post-date">April 11, 2026</span>
+    </div>
+        <h2 id="00-post-metadata">00. Post Metadata</h2>
+<p>When writing a post, always give the title starting with the date of the post in YYYY-MM-DD followed by the title, all separated by dahses then with an .md extension for (markdown)
+Give it frontmatter (metadata) by putting three dashes at the very top of the page.<br />
+Some frontmatter that you must include:</p>
+<ul>
+  <li><strong>title</strong> which is the name of the post and what will be displayed in the top of the tab of this webpage</li>
+  <li><strong>permalink</strong> this will tell the website what the URL should be for this post, make it easy to access so if other people are copying a link you send them, it will be easy to see.</li>
+  <li><strong>coverimage</strong> this is the URL for the image used as a cover. It should be 3:2 in dimension.</li>
+  <li><strong>description</strong> if you don’t have an image, this will display instead. Try and keep it to 50 characters.</li>
+</ul>
+
+<h2 id="01-headings">01. Headings</h2>
+<h1 id="heading-level-1">Heading Level 1</h1>
+<h2 id="heading-2">Heading 2</h2>
+<h3 id="heading-3">Heading 3</h3>
+<h4 id="heading-4-etc">Heading 4 etc.</h4>
+<p>they are formatted with # and would like like this in text:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># Heading Level 1
+## Heading 2
+### Heading 3
+#### Heading 4 etc.  
+</code></pre></div></div>
+
+<h2 id="02-formatting-text">02. Formatting Text</h2>
+<p>To end a line and have spaces, end the line with two spaces then start a new line like so<br />
+See?<br />
+This is how you <strong>bold text</strong> or like <strong>this</strong>.
+Italicize text like <em>so</em> or <em>so</em>.
+To do both, use three asterisks/underscores like <strong><em>so</em></strong> or <strong><em>so</em></strong>.<br />
+To create blockquotes, put a side arrow at the start of each line like so</p>
+<blockquote>
+  <p>blockquotes</p>
+
+  <p>cool right? Add an extra line underneath it too.</p>
+</blockquote>
+
+<p>And this is what it looks like in markdown:</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>This is how you **bold text** or like __this__.
+Italicize text like *so* or _so_.
+To do both, use three asterisks/underscores like ***so*** or ___so___.  
+To create blockquotes, put a side arrow at the start of each line like so
+&gt; blockquotes
+&gt;
+&gt; cool right? Add an extra line underneath it too.
+</code></pre></div></div>
+
+<h2 id="03-lists">03. Lists</h2>
+
+<p>To create a list, simply number it with numbers or dashes, pluses, or asterisks:</p>
+<ol>
+  <li>like This</li>
+  <li>and this</li>
+  <li>and this</li>
+</ol>
+
+<p>or like so:</p>
+<ul>
+  <li>Hey Ladies</li>
+  <li>Hey Fellas</li>
+  <li>and all the people who call themselves players</li>
+</ul>
+
+<p>To nest a list, simply indent it like so:</p>
+<ul>
+  <li>move in</li>
+  <li>now move out
+    <ul>
+      <li>breathe in</li>
+      <li>breathe out
+Add four spaces to add a paragraph within a list but…</li>
+    </ul>
+  </li>
+  <li>…to preserve list continuity</li>
+</ul>
+
+<h2 id="04-horizontal-rules">04. Horizontal Rules</h2>
+
+<p>To create a horizontal rule, use three asterisks, dashes, or underscores…</p>
+
+<hr />
+
+<p>or</p>
+
+<hr />
+
+<h2 id="05-links">05. Links</h2>
+<p>easy… now, to create links <a href="https://duckduckgo.com" title="Search Engine">enclose the linked text in square brackets</a> and include the link in round parenthesis<br />
+Alternatively, if you enclose a link within a greater than and less than symbol, it will automatically become a link itself <a href="https://duckduckgo.com">https://duckduckgo.com</a></p>
+
+<h2 id="06-images">06. Images</h2>
+<p>To add an image, you need an exclamation mark with the alt text in square brackets, then the url in round parenthesis</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>![Alternative Text](assets/images/logo.png)  
+</code></pre></div></div>
+<p>which will look like this<br />
+<img src="assets/images/logo.png" alt="Alternative Text" /><br />
+The image will display on a new line and be centred.</p>
+
+<p>If you want to have a section with text on one side and an image on the other, use <strong>this template</strong>. Change the text inside the &lt;p&gt; tags and image source in the ‘’ quote marks. Make sure to leave the absolute_url bit completely alone, just the stuff inside the ‘’.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;section class="content-section"&gt;
+  &lt;div class="content-wrapper"&gt;
+    &lt;div class="text-content"&gt;
+      &lt;p&gt;
+      Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat.
+      Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat.
+      &lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="image-content"&gt;
+        &lt;img src="http://localhost:4000/assets/images/heroImage.jpg" alt="Description"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+</code></pre></div></div>
+
+<p>It will look like this:</p>
+
+<section class="content-section">
+  <div class="content-wrapper">
+    <div class="text-content">
+      <p>
+      Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos. <br /><br />
+      Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
+      </p>
+    </div>
+    <div class="image-content">
+        <img src="http://localhost:4000/assets/images/heroImage.jpg" alt="Description" />
+    </div>
+  </div>
+</section>
+
+<p>Note that each time you place a new section, the image will alternate from left to right automatically..</p>
+
+<p>And if you want a gallery, copy the following code into your document:</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;div class="post-gallery"&gt;
+
+  &lt;div class="post-gallery-item"&gt;
+    &lt;a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+      &lt;img src="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+    &lt;/a&gt;
+    &lt;div class="post-image-description"&gt;An image&lt;/div&gt;
+  &lt;/div&gt;
+
+&lt;/div&gt;
+</code></pre></div></div>
+
+<p>The things you will need to edit for the gallery are:</p>
+<ul>
+  <li>the <strong>href=</strong> which will be the path for your images</li>
+  <li>the <strong>img src=</strong> which will be the same path as for <strong>href=</strong></li>
+  <li>the <strong>image-description</strong> which is written as <em>an image</em> here but you can change it to whatever title you want.</li>
+</ul>
+
+<p>It will display like this:</p>
+<div class="post-gallery">
+
+   <div class="post-gallery-item">
+     <a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg">
+       <img src="http://localhost:4000/assets/images/heroImage.jpg" />
+     </a>
+     <div class="post-image-description">An image</div>
+   </div>
+
+ </div>
+
+<p>And if you copy and paste <strong><em>more</em></strong> divs, you can have a much larger gallery!</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;div class="post-gallery"&gt;
+
+  &lt;div class="post-gallery-item"&gt;
+    &lt;a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+      &lt;img src="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+    &lt;/a&gt;
+    &lt;div class="post-image-description"&gt;An image&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="post-gallery-item"&gt;
+    &lt;a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+      &lt;img src="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+    &lt;/a&gt;
+    &lt;div class="post-image-description"&gt;Another image&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="post-gallery-item"&gt;
+    &lt;a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+      &lt;img src="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+    &lt;/a&gt;
+    &lt;div class="post-image-description"&gt;And another one&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="post-gallery-item"&gt;
+    &lt;a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+      &lt;img src="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+    &lt;/a&gt;
+    &lt;div class="post-image-description"&gt;You tell 'em kwai jung&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="post-gallery-item"&gt;
+    &lt;a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+      &lt;img src="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+    &lt;/a&gt;
+    &lt;div class="post-image-description"&gt;No more big government&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="post-gallery-item"&gt;
+    &lt;a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+      &lt;img src="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+    &lt;/a&gt;
+    &lt;div class="post-image-description"&gt;Another image&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="post-gallery-item"&gt;
+    &lt;a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+      &lt;img src="http://localhost:4000/assets/images/heroImage.jpg"&gt;
+    &lt;/a&gt;
+    &lt;div class="post-image-description"&gt;Another&lt;/div&gt;
+  &lt;/div&gt;
+
+&lt;/div&gt;
+</code></pre></div></div>
+
+<p>which will look like this:</p>
+<div class="post-gallery">
+
+  <div class="post-gallery-item">
+    <a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg">
+      <img src="http://localhost:4000/assets/images/heroImage.jpg" />
+    </a>
+    <div class="post-image-description">An image</div>
+  </div>
+
+  <div class="post-gallery-item">
+    <a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg">
+      <img src="http://localhost:4000/assets/images/heroImage.jpg" />
+    </a>
+    <div class="post-image-description">Another image</div>
+  </div>
+
+  <div class="post-gallery-item">
+    <a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg">
+      <img src="http://localhost:4000/assets/images/heroImage.jpg" />
+    </a>
+    <div class="post-image-description">And another one</div>
+  </div>
+
+  <div class="post-gallery-item">
+    <a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg">
+      <img src="http://localhost:4000/assets/images/heroImage.jpg" />
+    </a>
+    <div class="post-image-description">You tell 'em kwai jung</div>
+  </div>
+
+  <div class="post-gallery-item">
+    <a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg">
+      <img src="http://localhost:4000/assets/images/heroImage.jpg" />
+    </a>
+    <div class="post-image-description">No more big government</div>
+  </div>
+
+  <div class="post-gallery-item">
+    <a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg">
+      <img src="http://localhost:4000/assets/images/heroImage.jpg" />
+    </a>
+    <div class="post-image-description">Another image</div>
+  </div>
+
+  <div class="post-gallery-item">
+    <a target="_blank" href="http://localhost:4000/assets/images/heroImage.jpg">
+      <img src="http://localhost:4000/assets/images/heroImage.jpg" />
+    </a>
+    <div class="post-image-description">Another</div>
+  </div>
+
+</div>
+
+<p>And finally, to embed videos like this:</p>
+<div class="post-iFrame-Container">
+<iframe title="x" width="500" height="281" src="https://www.youtube.com/embed/XWyH1YhO9dY?si=AztvVOFwNuQf0_XV" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+</div>
+
+<p>and the code looks like this:</p>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;div class="post-iFrame-Container"&gt;
+  &lt;iframe title="x" width="500" height="281" src="https://www.youtube.com/embed/XWyH1YhO9dY?si=AztvVOFwNuQf0_XV" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""&gt;&lt;/iframe&gt;
+&lt;/div&gt;
+</code></pre></div></div>
+<p>Change the <strong><em>src=</em></strong> to the link of your video/website</p>
+
+</div>
+</article>
+
+</main>
+
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <!-- Navigation Links -->
+    <nav class="footer-nav">
+      <ul>
+        
+          <li><a href="/trial">Trial</a></li>
+        
+          <li><a href="/updates">Updates</a></li>
+        
+          <li><a href="/related_studies">Related Studies</a></li>
+        
+          <li><a href="/team">Team</a></li>
+        
+          <li><a href="/collaborators">Collaborators</a></li>
+        
+          <li><a href="/capacity_strengthening">Capacity Strengthening</a></li>
+        
+          <li><a href="/resources-publications">Resources and Publications</a></li>
+        
+      </ul>
+    </nav>
+
+    <!-- Social Media Links -->
+    <div class="footer-social">
+      <ul>
+        <li><a href="https://x.com/yourhandle" class="social-link x" title="X">X</a></li>
+        <li><a href="https://youtube.com/yourchannel" class="social-link youtube" title="YouTube">YouTube</a></li>
+        <li><a href="https://instagram.com/yourhandle" class="social-link instagram" title="Instagram">Instagram</a></li>
+        <li><a href="https://linkedin.com/company/yourcompany" class="social-link linkedin" title="LinkedIn">LinkedIn</a></li>
+      </ul>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-copyright">
+      <a href="http://localhost:4000"><p>&copy; 2025-2026 PROMISE Trial. All rights reserved. <br>Designed by S. Ferrand.</p></a>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>

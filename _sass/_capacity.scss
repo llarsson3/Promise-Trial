@@ -1,0 +1,94 @@
+@use 'variables' as v;
+
+.capacity-grid{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  position: relative;
+}
+
+.capacity-grid-item{
+  display: flex;
+  flex-direction: column;
+  margin: 0 10px 15px 10px;
+  height: 320px;
+  position: relative;
+  transition: 0.2s ease;
+  border: 1px solid #FFFFFF;
+}
+
+
+.capacity-grid-item:hover {
+  border: 1px solid #000000;
+}
+
+.capacity-grid-item img{
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.capacity-grid-item .project-title{
+  text-align: center;
+  font-size: v.$font-size-lg;
+  margin: 0;
+}
+
+.capacity-grid-item .project-topic{
+  text-align: center;
+  color: #808080;
+  margin: 0 0 15px 0;
+}
+
+.capacity-grid-item .project-description{
+  background-color: white;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  inset: 0;
+  z-index: 10;
+  margin: 0;
+  padding: 15px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.capacity-grid-item .project-description p{
+  margin: 0;
+  font-size: clamp(10px, 2.5vw, 14px);
+}
+
+
+
+.capacity-grid-item .project-description{
+  text-align: center;
+}
+
+.capacity-grid-item .project-description.hidden{
+  display: none;
+}
+
+
+@media (min-width: 993px) {
+  .capacity-grid-item{
+    width: clamp(250px, calc(0.45*(100vw - 300px)), 500px);
+    height: clamp(300px, calc(0.63*(100vw - 300px)), 500px);
+  }
+  .capacity-grid-item img{
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .capacity-grid-item{
+    width: clamp(250px, 40vw, 500px);
+    height: clamp(300px, 40vw, 550px);
+  }
+
+  .capacity-grid{
+    justify-content: center;
+  }
+}

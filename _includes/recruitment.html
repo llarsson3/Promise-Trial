@@ -1,0 +1,27 @@
+{% assign recruitment = site.data.recruitment | last %}
+{% assign percentage = recruitment.count | times: 100 | divided_by: 12780 %}
+{% assign sites = recruitment.sites %}
+
+<div class="recruitment">
+  <h3>Recruitment Status Dashboard</h3>
+  <table style="width:100%">
+    <colgroup>
+      <col span="1" style="width: 40%">
+      <col span="1" style="width: 60%">
+    </colgroup>
+  <tr>
+    <td>Number of Sites Recruiting&colon;</td>
+    <td>{{ sites }}</td>
+  </tr>
+  <tr>
+    <td>Recruitment Progress&colon;</td>
+    <td>{{ recruitment.count }}&#47;12780 participants</td>
+  </tr>
+</table>
+
+  <h2>{{ percentage }}&#37;</h2>
+  <div class="progress-bar">
+      <div class="progress-fill" style="width: {{ percentage }}%;">
+      </div>
+  </div>
+</div>

@@ -1,0 +1,53 @@
+title: PROMISE Trial
+description: The PROMISE Trial is a platform to collect data from pregnant women, testing them for Sexually Transmitted Infections (STIs). The aim is to conduct validations of novel STI diagnostics and investigate i) the vaginal microbiome and metagenome, ii) the effects of climate change in pregnancy on maternal and neonatal outcomes, iii) the epidemiology of STI sequelae such as neonatal conjunctivitis, iv) clinical and long-term outcomes of syphilis-exposed babies, and v) linkage between inflammation and adverse birth outcomes. Our research will be coupled with a concerted plan to facilitate translation of findings into policy to achieve maximal impact, and to engage in proactive dialogue with policy and industry groups and communities throughout the study.
+url: ""
+baseurl: ""
+theme: promise-trial
+
+# Build settings
+markdown: kramdown
+kramdown:
+  syntax_highlighter: rouge
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Collections for organizing pages
+collections:
+  posts:
+    output: true
+    permalink: /updates/:year/:month/:day/:title/
+  pages:
+    output: true
+    permalink: /
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+# Related Studies plugin that generates a new page for each new study.
+studies:
+  json: 'related_studies.json'     # JSON filename in _data
+  output_dir: 'studies'             # Output directory for generated pages
+  layout: 'study'                   # Layout template name (without .html)
+  index_title: 'Related Studies'    # Title for the index page
+
+# Theme settings
+theme_settings:
+  primary_color: "#d3534a"
+  secondary_color: "#eb9080"
+  accent_color: "#8a2b26"

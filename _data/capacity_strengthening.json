@@ -1,0 +1,46 @@
+{
+  "MSc": [
+    {
+      "name": "Ryan Manyau",
+      "id": "1",
+      "topic": "Distance Based Learning MSc in Epidemiology at LSHTM. However I wanted to add more words",
+      "url": "/assets/images/heroImage.jpg",
+      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+    }
+  ],
+
+  "PhD": [
+    {
+      "name": "Grant Murewanhema",
+      "id": "2",
+      "topic": "XoXo",
+      "url": "/assets/images/heroImage.jpg",
+      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+    },
+
+    {
+      "name": "Jacqueline Kabongo",
+      "id": "3",
+      "topic": "XoXo",
+      "url": "/assets/images/heroImage.jpg",
+      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+    },
+
+    {
+      "name": "Fiona Gambanga",
+      "id": "4",
+      "topic": "XoXo",
+      "url": "/assets/images/heroImage.jpg",
+      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+    },
+
+    {
+      "name": "Francis Simmonds",
+      "id": "5",
+      "topic": "XoXo",
+      "url": "/assets/images/heroImage.jpg",
+      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+    }
+
+  ]
+}

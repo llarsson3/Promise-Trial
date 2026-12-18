@@ -1,0 +1,102 @@
+---
+layout: default
+---
+{% if page.banner_image_url%}
+  <section class="hero-banner">
+    <img src="{{ page.banner_image_url | absolute_url }}" alt="PROMISE - Protecting mothers and babies" class="hero-banner-image">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">{{ page.short_title }}</h1>
+    </div>
+  </section>
+<main>
+<article class="study-page-article">
+  {% else %}
+  <main>
+    <header class="page-header">
+        <h1>{{ page.short_title }}</h1>
+        <hr class="flourish">
+    </header>
+    <article class="study-page-article">
+  {% endif %}
+<div class="study_metadata">
+  <p><b>Study Title&#58;</b> {{ page.title }}</p><br>
+  {% if page.lead_researcher %}<p class="lead-researcher"><b>Lead Researcher(s)&#58; </b> {{ page.lead_researcher }}</p>{% endif %}
+  {% if page.study_dates %}<p class="study-dates"><b>Study Dates&#58; </b> {{ page.study_dates }}</p>{% endif %}
+  {% if page.funders %}<p><b>Funders&#58; </b> {{ page.funders }} </p> {% endif %}
+  {% if page.partners %}<p><b>Partners&#58; </b> {{ page.partners }}</p>{% endif %}
+</div>
+
+
+  {% if page.background %}
+    <section class="background">
+      <h2>Background</h2>
+      <p>{{ page.background }}</p>
+    </section>
+  {% endif %}
+
+  {% if page.aim %}
+    <section class="aims">
+      <h2>Aims</h2>
+      <ul>
+        {% for aim_item in page.aim %}
+          <li>{{ aim_item }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+
+  {% if page.study_design %}
+    <section class="study-design">
+      <h2>Study Design</h2>
+      <p>{{ page.study_design }}</p>
+    </section>
+  {% endif %}
+
+
+
+  {% if page.video %}
+    <section class="video">
+      <h2>Video</h2>
+      <div class="post-iFrame-Container">
+        <iframe title="x" width="500" height="281" src="{{ page.video }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+      </div>
+    </section>
+  {% endif %}
+
+  {% if page.publications %}
+    <section class="publications">
+      <h2>Publications</h2>
+      <ol>
+        {% for pub in page.publications %}
+          <li>
+            <a href="{{ pub.hyperlink }}" target="_blank">{{ pub.title }}</a>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endif %}
+
+  <!-- Navigation between studies -->
+<nav class="study-navigation">
+  <div class="nav-links">
+    {% if page.previous_study %}
+      <a href="{{ page.previous_study.url }}" class="nav-link nav-prev">
+        ← Previous Study
+      </a>
+    {% else %}
+      <span class="nav-link nav-prev disabled">← Previous Study</span>
+    {% endif %}
+
+    {% if page.next_study %}
+      <a href="{{ page.next_study.url }}" class="nav-link nav-next">
+        Next Study →
+      </a>
+    {% else %}
+      <span class="nav-link nav-next disabled">Next Study →</span>
+    {% endif %}
+  </div>
+</nav>
+
+</article>
+</main>

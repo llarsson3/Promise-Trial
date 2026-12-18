@@ -1,0 +1,170 @@
+@use 'variables' as v;
+.site-footer {
+  background-color: v.$light-bg;
+  padding: 30px 20px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Navigation Section */
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.footer-nav li {
+  display: inline;
+}
+
+.footer-nav a {
+  color: v.$footer-text;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+
+.footer-nav a:hover {
+  color: v.$secondary-color;
+}
+
+/* Social Media Section */
+.footer-social {
+  display: flex;
+  justify-content: center;
+}
+
+.footer-social ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.footer-social li {
+  display: inline;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #222;
+  font-size: 0;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+}
+
+.social-link:hover {
+  transform: translateY(-3px);
+}
+
+.social-link.x:hover {
+  background-color: #000;
+}
+
+.social-link.youtube:hover {
+  background-color: #ff0000;
+}
+
+.social-link.instagram:hover {
+  background-color: #e1306c;
+}
+
+.social-link.linkedin:hover {
+  background-color: #0a66c2;
+}
+
+/* Copyright Section */
+.footer-copyright {
+  border-top: 1px solid v.$footer-text;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer-copyright p {
+  margin: 0;
+}
+
+.footer-copyright a {
+  text-decoration: none;
+  color: v.$footer-text;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-content {
+    gap: 15px;
+  }
+
+  .footer-nav ul {
+    gap: 12px;
+  }
+
+  .footer-nav a {
+    font-size: 13px;
+  }
+
+  .social-link {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-footer {
+    padding: 20px 15px;
+  }
+
+  .footer-nav ul {
+    gap: 10px;
+  }
+
+  .footer-nav a {
+    font-size: 12px;
+  }
+
+  .footer-social ul {
+    gap: 12px;
+  }
+
+  .social-link {
+    width: 32px;
+    height: 32px;
+  }
+
+  .footer-copyright {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 993px) {
+  .site-footer {
+    margin-left: 300px;
+    margin-right: 0px;
+  }
+}
+
+@media (max-width: 992px) {
+  .site-footer {
+    margin: 0px;
+  }
+}

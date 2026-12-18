@@ -1,0 +1,18 @@
+@use 'variables' as v;
+
+body,h1,h2,h3,h4,h5{font-family:v.$font-family-base;}
+
+h1 {font-size: v.$font-size-xxxl; margin: 60px 0 0 0;}
+h2 {font-size: v.$font-size-xxl; margin: 30px 0 0 0;}
+h3 {font-size: v.$font-size-xl;}
+h4 {font-size: v.$font-size-lg;}
+p {font-size: v.$font-size-base;}
+main p{color: v.$text-color;}
+main h1, h3, h4{color: v.$header-color;}
+main h2,{color: v.$Alt-header-color;}
+a {text-decoration: none; color: inherit;}
+
+*::selection {
+  background-color: v.$secondary-color;
+  color: v.$light-text; }
+*::-moz-selection { color: v.$accent-color; }

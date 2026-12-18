@@ -1,0 +1,16 @@
+// Main stylesheet imports
+@use 'variables';
+@use 'typography';
+
+@use 'capacity';
+@use 'collaborators';
+@use 'footer';
+@use 'header';
+@use 'index';
+@use 'page';
+@use 'studies';
+@use 'team';
+@use 'updates';
+
+html {overflow-x: hidden;}
+body {background-color: variables.$background-color;}

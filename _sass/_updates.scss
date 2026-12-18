@@ -1,0 +1,49 @@
+@use 'variables' as v;
+
+.post-grid{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.post-item{
+  width: 300px;
+  height: 300px;
+  margin: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  border: 1px solid #FFF;
+  transition: 0.2s ease;
+}
+
+.post-item:hover{
+  border: 1px solid #000;
+}
+
+.post-image{
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: auto;
+}
+
+.post-description{
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  margin: 75px 10px auto 10px;
+}
+
+.post-title{
+  font-size: v.$font-size-lg;
+  margin-top: auto;
+}
+
+.post-date{
+  font-size: v.$font-size-base;
+  color: gray;
+}

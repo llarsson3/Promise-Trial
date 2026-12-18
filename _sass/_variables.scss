@@ -1,0 +1,40 @@
+// Typography
+$font-family-base: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+$font-family-mono: 'Courier New', monospace;
+$font-size-base: 1rem;
+$font-size-menu: clamp(12px, 3vh, 18px);      //Menu item font size
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.75rem;
+$font-size-xxl: 2rem;
+$font-size-xxxl: 3rem;
+
+
+
+// Color variables - Research Trial Theme
+$primary-color: #d3534a;           // Medium Red
+$secondary-color: #eb9080;         // Light Rose
+$accent-color: #8a2c25;            // Dark Red
+$text-color: #000;                 //Color of text in website
+$header-color: #000;              //Color of Headers in website
+$Alt-header-color: $accent-color;              //Alternative Color of H2 Headers in website
+$light-text: #666;
+$darker-bg: #a2332b;               // Navigation Sidebar Background Color
+$menu-text: #fff;                   //Used in Navigator Sidebar text
+$light-bg: #ddd;                   // Footer Background Color
+$footer-text: #000;                 //Used in Footer text
+$border-color: #ddd;
+$background-color: #fff;
+$alternate-table-color: #f0f0f0;  //Alternating Table Row color
+$recruitment-text-color: #ffffff; //Recruitment Status Dashboard Text Color
+$recruitment-bg-color: #3d3d3d; //Recruitment Status Dashboard Background Color
+
+
+//Team Page variables
+$team_member_hover_effect: invert(100%);        //What happens when you hover over an image of a team member
+//$team_member_hover_effect: grayscale(100%);
+$team_expanded_card_background: white;                  //Background colour of expanded card when you click on a team member
+
+
+//Collaborator Page variables
+$collaborator_hover_effect: invert(100%);        //What happens when you hover over an image of a team member
+//$collaborator_hover_effect: grayscale(100%);

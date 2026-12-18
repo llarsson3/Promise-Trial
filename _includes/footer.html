@@ -1,0 +1,27 @@
+<footer class="site-footer">
+  <div class="footer-content">
+    <!-- Navigation Links -->
+    <nav class="footer-nav">
+      <ul>
+        {% for pg in site.pages %}
+          <li><a href="{{ pg.url | relative_url }}">{{ pg.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    <!-- Social Media Links -->
+    <div class="footer-social">
+      <ul>
+        <li><a href="https://x.com/yourhandle" class="social-link x" title="X">X</a></li>
+        <li><a href="https://youtube.com/yourchannel" class="social-link youtube" title="YouTube">YouTube</a></li>
+        <li><a href="https://instagram.com/yourhandle" class="social-link instagram" title="Instagram">Instagram</a></li>
+        <li><a href="https://linkedin.com/company/yourcompany" class="social-link linkedin" title="LinkedIn">LinkedIn</a></li>
+      </ul>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-copyright">
+      <a href="{{ site.url }}"><p>&copy; 2025-{{ site.time | date: '%Y' }} {{ site.title }}. All rights reserved. <br>Designed by S. Ferrand.</p></a>
+    </div>
+  </div>
+</footer>

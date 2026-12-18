@@ -1,0 +1,190 @@
+@use 'variables' as v;
+
+/* Resources, Publications, and Studies */
+
+// Publications
+.publications-list{
+  list-style: none;
+}
+
+.publication-item p{
+  transition: 0.25s ease;
+}
+
+.publication-item:hover p{
+  color: v.$accent-color;
+}
+
+
+//Resources
+.resource_Container{
+  display: flex;
+  flex-direction: column;
+}
+
+.resource_item{
+  display: flex;
+  flex-direction: row;
+  margin: 0 0 10px 0;
+  padding-top: 10px;
+  align-items: center;
+  border-top: solid v.$border-color 2.5px;
+  transition: 0.5s ease;
+}
+
+.resource_item:hover{
+  border-top: solid v.$primary-color 2.5px;
+}
+
+.resource_item .resource-image{
+  width: 130px;
+  height: 183px;
+  object-fit: cover;
+}
+
+.resource_item .resource_text p{
+  margin: 0 0 0 15px;
+}
+
+.resource_item .resource_text .resource-date{
+  text-transform: uppercase;
+  color: v.$accent-color;
+  font-weight: bold;
+  font-size: 0.75rem;
+}
+
+.resource_item .resource_text .resource-title{
+  font-size: v.$font-size-xl;
+}
+
+.resource_item .resource_text .resource-description{
+  font-size: v.$font-size-base;
+  color: v.$light-text;
+}
+
+@media screen and (max-width: 600px) {
+  .resource_item{
+    flex-direction: column;
+  }
+}
+
+
+// Studies
+.studies-list{
+  display: flex;
+  flex-direction: column;
+}
+
+.study-item{
+  display: flex;
+  margin: 0 0 10px 0;
+  padding-top: 10px;
+  align-items: center;
+  border-top: solid v.$border-color 2.5px;
+  transition: 0.5s ease;
+}
+
+.study-item:hover{
+  border-top-color: v.$accent-color;
+}
+
+.study-item img{
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.study-item .study-text p{
+  margin: 0 0 0 30px;
+}
+
+.study-item .study-text .study_short_title{
+  color: black;
+  font-weight: bold;
+  font-size: v.$font-size-xl;
+}
+
+/*
+.study-item .study-text .read_button{
+  width: calc(100% - 60px);
+  text-align: center;
+  border: 1px solid black;
+  padding: 5px 0;
+  margin: 5px 30px;
+  transition: 0.25s ease;
+}
+
+.study-item .study-text .read_button:hover{
+  background-color: v.$accent-color;
+  color: v.$menu-text;
+  border-color: v.$accent-color;
+}
+
+*/
+
+@media screen and (max-width: 600px) {
+  .study-item{
+    flex-direction: column;
+  }
+
+  .study-item .study-text p{
+    margin:  0 30px;
+    text-align: center;
+  }
+
+}
+
+
+//Study Page
+.study-page-article{
+  max-width: clamp(980px, 70vw, 1400px);
+  margin: auto;
+}
+
+.study_metadata{
+  margin: 25px 0 0 0;
+}
+
+.study_metadata p{
+  margin: 0;
+}
+
+.publications li{
+  transition: 0.25s ease;
+}
+
+.publications li:hover{
+  color: v.$accent-color;
+}
+
+.study-navigation {
+  margin: 2rem 0;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+  border: 1px solid v.$accent-color;
+}
+
+/* Active links */
+a.nav-link:hover {
+  background-color: v.$accent-color;
+  color: v.$menu-text;
+}
+
+/* Disabled state */
+.nav-link.disabled {
+  background-color: #e9ecef;
+  color: #6c757d;
+  border-color: #dee2e6;
+  cursor: not-allowed;
+}

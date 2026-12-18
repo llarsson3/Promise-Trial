@@ -1,0 +1,24 @@
+<!-- Overlay for mobile -->
+<div class="overlay" id="myOverlay" onclick="closeSidebar()"></div>
+
+<nav class="sidebar" id="mySidebar">
+  <a href="javascript:void(0)" onclick="closeSidebar()" class="close-button">Close Menu</a>
+  <div class="sidebar-logo">
+    <a href="{{ site.url }}"><img src="{{ '/assets/images/logo.svg' | absolute_url }}" alt="logo"></a>
+  </div>
+  <div class="bar-block">
+    {% for pg in site.pages %}
+      <a
+        href="{{ pg.url | relative_url }}"
+        onclick="closeSidebar()"
+        class="bar-item {% if pg.url == page.url %}active-bar-item{% endif %}">
+        {{ pg.title }}
+      </a>
+    {% endfor %}
+  </div>
+</nav>
+
+<header class="header-top">
+  <button class="menu-toggle" onclick="openSidebar()">☰</button>
+  <a href="{{ site.url }}"><span class="header-title">{{ site.title }}</span></a>
+</header>
