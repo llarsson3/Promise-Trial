@@ -1,0 +1,5 @@
+[build]
+  # Install gems before building so the build works even when the
+  # dependency install step is skipped (e.g. CLI/preview deploys).
+  command = "bundle install && bundle exec jekyll build"
+  publish = "_site"
