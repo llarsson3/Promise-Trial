@@ -3,27 +3,32 @@
     {
       "id": "msc1",
       "name": "Mapping syndromic management in the public sector",
-      "description": "How STIs are managed through syndromic management in public sector clinics in Harare."
+      "description": "How STIs are managed through syndromic management in public sector clinics in Harare",
+      "student": "Honor Llewellyn"
     },
     {
       "id": "msc2",
       "name": "Mapping HIV and syphilis care cascades",
-      "description": "Where pregnant women drop out of the HIV and syphilis testing, treatment and care cascades."
+      "description": "Where pregnant women drop out of the HIV and syphilis testing, treatment and care cascades",
+      "student": "Isabella Whittall"
     },
     {
       "id": "msc3",
       "name": "Adaptation to climate impacts",
-      "description": "How pregnant women in urban Harare adapt to climate-related stressors such as heat, drought and food shortages."
+      "description": "How pregnant women in urban Harare adapt to climate-related stressors such as heat, drought and food shortages",
+      "student": "Kirsten Cheung"
     },
     {
       "id": "msc4",
       "name": "Food and water insecurity and dietary diversity",
-      "description": "Levels of food and water insecurity and dietary diversity among pregnant women in PROMISE."
+      "description": "Levels of food and water insecurity and dietary diversity among pregnant women in PROMISE",
+      "student": "Delia Johnson"
     },
     {
       "id": "msc5",
-      "name": "Blood pressure trajectories in pregnancy",
-      "description": "Longitudinal blood pressure trajectories in pregnancy and the effect of hypertension on pregnancy outcomes."
+      "name": "Syndemics and multimorbidity in pregnancy",
+      "description": "How STIs, HIV, syphilis and other conditions such as hypertension and common mental disorders cluster and interact among pregnant women in PROMISE",
+      "student": "Bláthnáit Logan"
     }
   ],
   "PhD": [
@@ -35,11 +40,11 @@
       "description": "Grant is a PROMISE co-investigator. His PhD uses AI-assisted ultrasound within PROMISE to detect foetal growth restriction. He passed his PhD upgrade at the London School of Hygiene & Tropical Medicine in 2026."
     },
     {
-      "name": "Jacqueline Kabongo",
+      "name": "Paidamoyo Bodzo",
       "id": "3",
-      "topic": "XoXo",
-      "url": "/assets/images/heroImage.jpg",
-      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+      "topic": "",
+      "url": "/assets/images/team/Profile Picture.png",
+      "description": ""
     },
     {
       "name": "Fiona Gambanga",

@@ -920,6 +920,11 @@ code {
   display: block;
 }
 
+object.PromiseDesignIMG {
+  height: auto;
+  aspect-ratio: 500 / 423.1;
+}
+
 /* Resources, Publications, and Studies */
 .publications-list {
   list-style: none;
