@@ -1,13 +1,10 @@
-{% comment %} Home page: the three most recent posts {% endcomment %}
+{% comment %} Home page: the three most recent posts that have a cover photo {% endcomment %}
+{% assign photo_posts = site.posts | where_exp: "post", "post.coverimage" %}
 <article class="post-grid">
-  {% for post in site.posts limit:3 %}
+  {% for post in photo_posts limit:3 %}
     <a href="{{ post.url | absolute_url }}">
     <div class="post-item">
-      {% if post.coverimage %}
       <img src="{{ post.coverimage }}" class="post-image">
-      {% else %}
-      <p class="post-description">{{ post.description }}</p>
-      {% endif %}
       <p class="post-title">{{ post.title }}<br><span class="post-date">{{ post.date | date: "%-d %B %Y" }}</span></p>
     </div>
     </a>
