@@ -1,5 +1,10 @@
+{% comment %}
+  Reads the last row of _data/recruitment.csv (date,count,sites).
+  The nightly dashboard job appends a row with website_recruitment_update.R.
+{% endcomment %}
 {% assign recruitment = site.data.recruitment | last %}
-{% assign percentage = recruitment.count | times: 100 | divided_by: 12780 %}
+{% assign target = 12780 %}
+{% assign percentage = recruitment.count | times: 100 | divided_by: target %}
 {% assign sites = recruitment.sites %}
 
 <div class="recruitment">
@@ -15,7 +20,11 @@
   </tr>
   <tr>
     <td>Recruitment Progress&colon;</td>
-    <td>{{ recruitment.count }}&#47;12780 participants</td>
+    <td>{{ recruitment.count }}&#47;{{ target }} participants</td>
+  </tr>
+  <tr>
+    <td>Last Updated&colon;</td>
+    <td>{{ recruitment.date | date: "%-d %B %Y" }}</td>
   </tr>
 </table>
 

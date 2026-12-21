@@ -3,21 +3,19 @@
     {
       "name": "Ryan Manyau",
       "id": "1",
-      "topic": "Distance Based Learning MSc in Epidemiology at LSHTM. However I wanted to add more words",
-      "url": "/assets/images/heroImage.jpg",
-      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+      "topic": "MSc in Clinical Trials, London School of Hygiene & Tropical Medicine (CREATIVE Fellowship)",
+      "url": "/assets/images/capacity/ryan-manyau.jpg",
+      "description": "Ryan is a medical laboratory scientist who coordinates PROMISE laboratory operations across the study clinics and the National Microbiology Reference Laboratory, based at the Biomedical Research and Training Institute. His work focuses on specimen pathways, turnaround times and laboratory data indicators that support decision-making and trial quality. He started his MSc in Clinical Trials at LSHTM in 2026 with a fully funded three-year CREATIVE Fellowship."
     }
   ],
-
   "PhD": [
     {
       "name": "Grant Murewanhema",
       "id": "2",
-      "topic": "XoXo",
-      "url": "/assets/images/heroImage.jpg",
-      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+      "topic": "AI ultrasound for foetal growth restriction",
+      "url": "/assets/images/capacity/grant-murewanhema.jpg",
+      "description": "Grant is a PROMISE co-investigator. His PhD uses AI-assisted ultrasound within PROMISE to detect foetal growth restriction. He passed his PhD upgrade at the London School of Hygiene & Tropical Medicine in 2026."
     },
-
     {
       "name": "Jacqueline Kabongo",
       "id": "3",
@@ -25,22 +23,19 @@
       "url": "/assets/images/heroImage.jpg",
       "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
     },
-
     {
       "name": "Fiona Gambanga",
       "id": "4",
-      "topic": "XoXo",
+      "topic": "Hypertension trajectories in pregnancy",
       "url": "/assets/images/heroImage.jpg",
-      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+      "description": "Fiona's PhD looks at blood pressure trajectories during pregnancy and after delivery in PROMISE participants, and the effect of hypertension on pregnancy outcomes. She passed her PhD upgrade at the London School of Hygiene & Tropical Medicine in 2026."
     },
-
     {
       "name": "Francis Simmonds",
       "id": "5",
-      "topic": "XoXo",
-      "url": "/assets/images/heroImage.jpg",
-      "description": "This is a description about the project this person worked on.  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vestibulum efficitur congue. In commodo maximus commodo. Nam finibus varius porta. Quisque placerat ante at elit vehicula, at suscipit purus pharetra. Ut consectetur malesuada velit, sit amet sollicitudin sapien sagittis vitae. Integer ut orci sed leo eleifend viverra. Pellentesque eu consectetur enim, et placerat dolor. "
+      "topic": "Long-term sequelae of maternal sexually transmitted infections",
+      "url": "/assets/images/capacity/francis-simmonds.jpg",
+      "description": "Francis started a PhD fellowship within PROMISE in November 2025 and registered at LSHTM in January 2026. His research looks at the long-term sequelae of maternal sexually transmitted infections in infants, including neonatal conjunctivitis and congenital syphilis. He passed his PhD upgrade at LSHTM in 2026. He is a public health researcher with a background in public health, data science, statistics and health economics, and more than ten years of experience in implementation science."
     }
-
   ]
 }
