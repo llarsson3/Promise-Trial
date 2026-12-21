@@ -92,6 +92,31 @@
   background-color: #0a66c2;
 }
 
+.social-link svg {
+  width: 20px;
+  height: 20px;
+  fill: #fff;
+}
+
+.social-link.email:hover {
+  background-color: v.$accent-color;
+}
+
+.footer-contact {
+  text-align: center;
+  font-size: 14px;
+  margin: 0;
+}
+
+.footer-contact a {
+  color: v.$footer-text;
+  text-decoration: underline;
+}
+
+.footer-contact a:hover {
+  color: v.$accent-color;
+}
+
 /* Copyright Section */
 .footer-copyright {
   border-top: 1px solid v.$footer-text;

@@ -262,6 +262,31 @@ a {
   background-color: #0a66c2;
 }
 
+.social-link svg {
+  width: 20px;
+  height: 20px;
+  fill: #fff;
+}
+
+.social-link.email:hover {
+  background-color: #8a2c25;
+}
+
+.footer-contact {
+  text-align: center;
+  font-size: 14px;
+  margin: 0;
+}
+
+.footer-contact a {
+  color: #000;
+  text-decoration: underline;
+}
+
+.footer-contact a:hover {
+  color: #8a2c25;
+}
+
 /* Copyright Section */
 .footer-copyright {
   border-top: 1px solid #000;
@@ -1070,7 +1095,7 @@ a.nav-link:hover {
 }
 
 .card-preview:hover .profile-image {
-  filter: invert(100%);
+  filter: none;
   transition: 0.2s ease;
 }
 
@@ -1184,6 +1209,28 @@ body:has(.card-toggle:checked)::before {
     font-size: 0.9rem;
   }
 }
+.member-institution {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.member-linkedin {
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.linkedin-icon {
+  width: 24px;
+  height: 24px;
+  fill: #0a66c2;
+  transition: 0.2s ease;
+}
+
+.member-linkedin:hover .linkedin-icon {
+  fill: #8a2c25;
+}
+
 .post-grid {
   display: flex;
   justify-content: center;
@@ -1230,6 +1277,39 @@ body:has(.card-toggle:checked)::before {
 .post-date {
   font-size: 1rem;
   color: gray;
+}
+
+.update-list {
+  max-width: 900px;
+  margin: 1rem auto 0 auto;
+  line-height: 1.6;
+}
+
+.update-list li {
+  margin-bottom: 0.75rem;
+}
+
+.update-list a:hover {
+  color: #8a2c25;
+}
+
+.see-more {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0 2rem 0;
+}
+
+.see-more-button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #8a2c25;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+}
+
+.see-more-button:hover {
+  background-color: #8a2c25;
+  color: #fff;
 }
 
 html {
