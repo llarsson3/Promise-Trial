@@ -6,28 +6,41 @@
 }
 
 .collab-item{
-  width: 140px;
-  height: 196px;
-  margin: 20px;
-  padding-bottom: 30px;
+  width: 220px;
+  margin: 15px;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-.collab-item img{
-    border-radius: 50%;
-    width: 140px;
-    height: 140px;
-    transition: 0.2s ease;
-    object-fit: cover;
+.collab-logo{
+  width: 220px;
+  height: 110px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid v.$border-color;
+  border-radius: 6px;
+  transition: 0.2s ease;
 }
 
-.collab-item:hover img{
-    filter: v.$collaborator_hover_effect;
+.collab-logo-text{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 12px;
+  box-sizing: border-box;
+  font-weight: 600;
+  color: v.$accent-color;
+}
+
+.collab-item:hover .collab-logo{
+  filter: v.$collaborator_hover_effect;
+  border-color: v.$accent-color;
 }
 
 .collab-item p{
   text-align: center;
-  font-size: 1.25rem;
+  font-size: 0.95rem;
+  margin: 0.5rem 0 0 0;
 }

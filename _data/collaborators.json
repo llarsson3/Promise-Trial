@@ -1,119 +1,83 @@
 {
   "funding": [
     {
-      "name": "MRC",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "Medical Research Council"
     },
-
     {
-      "name": "Gates",
-      "logo_url": "/assets/images/collaborators/Logo.png"
-    },
-
+      "name": "Gates Foundation"
+    }
   ],
-
-
-
   "academic": [
     {
-      "name": "LSHTM",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "London School of Hygiene & Tropical Medicine",
+      "logo_url": "/assets/images/collaborators/lshtm.png"
     },
-
     {
-      "name": "UCT",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "University of Cape Town"
     },
-
     {
-      "name": "UZ",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "University of Zimbabwe",
+      "logo_url": "/assets/images/collaborators/uz.png"
     },
-
     {
       "name": "University of Sydney",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "logo_url": "/assets/images/collaborators/sydney.png"
     },
-
     {
-      "name": "WSI",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "Wellcome Sanger Institute",
+      "logo_url": "/assets/images/collaborators/wsi.png"
     },
-
     {
-      "name": "Imperial",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "Imperial College London",
+      "logo_url": "/assets/images/collaborators/imperial.png"
     },
-
     {
-      "name": "Utrecht",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "Stellenbosch University",
+      "logo_url": "/assets/images/collaborators/stellenbosch.png"
+    },
+    {
+      "name": "University of North Carolina at Chapel Hill",
+      "logo_url": "/assets/images/collaborators/unc.png"
     }
-
   ],
-
-
-
   "ministry_of_health": [
     {
-      "name": "MOHCC",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "Ministry of Health and Child Care",
+      "logo_url": "/assets/images/collaborators/mohcc.png"
     }
-
   ],
-
-
-
   "laboratory": [
     {
-      "name": "NMRL",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "National Microbiology Reference Laboratory",
+      "logo_url": "/assets/images/collaborators/nmrl.png"
     },
-
     {
       "name": "Roche",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "logo_url": "/assets/images/collaborators/roche.png"
     }
-
   ],
-
-
-
   "implementation": [
     {
-      "name": "BRTI",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "Biomedical Research and Training Institute",
+      "logo_url": "/assets/images/collaborators/brti.png"
     },
-
     {
-      "name": "Harare City Health",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "City of Harare Health Department",
+      "logo_url": "/assets/images/collaborators/hch.png"
     },
-
     {
-      "name": "PGH",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "Parirenyatwa Group of Hospitals",
+      "logo_url": "/assets/images/collaborators/pgh.png"
     },
-
     {
-      "name": "SMCH",
-      "logo_url": "/assets/images/collaborators/Logo.png"
-    },
-
+      "name": "Sally Mugabe Central Hospital",
+      "logo_url": "/assets/images/collaborators/smch.png"
+    }
   ],
-
-
-
   "supporting": [
     {
-      "name": "SALT Africa",
-      "logo_url": "/assets/images/collaborators/Logo.png"
-    },
-
-    {
-      "name": "Gates",
-      "logo_url": "/assets/images/collaborators/Logo.png"
+      "name": "S.A.L.T. Africa",
+      "logo_url": "/assets/images/collaborators/salt.png"
     }
-
   ]
 }

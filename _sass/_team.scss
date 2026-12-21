@@ -168,3 +168,22 @@ body:has(.card-toggle:checked)::before {
 .member-linkedin:hover .linkedin-icon{
   fill: v.$accent-color;
 }
+
+.team-photo{
+  max-width: 1100px;
+  margin: 2rem auto;
+}
+
+.team-photo img{
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.team-photo figcaption{
+  text-align: center;
+  color: v.$light-text;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}

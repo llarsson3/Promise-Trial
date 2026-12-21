@@ -3,36 +3,26 @@
     {
       "id": "msc1",
       "name": "Mapping syndromic management in the public sector",
-      "topic": "MSc project",
-      "url": "/assets/images/capacity/msc-syndromic-management.svg",
       "description": "How STIs are managed through syndromic management in public sector clinics in Harare."
     },
     {
       "id": "msc2",
       "name": "Mapping HIV and syphilis care cascades",
-      "topic": "MSc project",
-      "url": "/assets/images/capacity/msc-care-cascades.svg",
       "description": "Where pregnant women drop out of the HIV and syphilis testing, treatment and care cascades."
     },
     {
       "id": "msc3",
       "name": "Adaptation to climate impacts",
-      "topic": "MSc project",
-      "url": "/assets/images/capacity/msc-climate-adaptation.svg",
       "description": "How pregnant women in urban Harare adapt to climate-related stressors such as heat, drought and food shortages."
     },
     {
       "id": "msc4",
       "name": "Food and water insecurity and dietary diversity",
-      "topic": "MSc project",
-      "url": "/assets/images/capacity/msc-food-water.svg",
       "description": "Levels of food and water insecurity and dietary diversity among pregnant women in PROMISE."
     },
     {
       "id": "msc5",
       "name": "Blood pressure trajectories in pregnancy",
-      "topic": "MSc project",
-      "url": "/assets/images/capacity/msc-blood-pressure.svg",
       "description": "Longitudinal blood pressure trajectories in pregnancy and the effect of hypertension on pregnancy outcomes."
     }
   ],
@@ -64,15 +54,6 @@
       "topic": "Long-term sequelae of maternal sexually transmitted infections",
       "url": "/assets/images/capacity/francis-simmonds.jpg",
       "description": "Francis started a PhD fellowship within PROMISE in November 2025 and registered at LSHTM in January 2026. His research looks at the long-term sequelae of maternal sexually transmitted infections in infants, including neonatal conjunctivitis and congenital syphilis. He passed his PhD upgrade at LSHTM in 2026. He is a public health researcher with a background in public health, data science, statistics and health economics, and more than ten years of experience in implementation science."
-    }
-  ],
-  "Fellowships": [
-    {
-      "name": "Ryan Manyau",
-      "id": "fellow1",
-      "topic": "MSc in Clinical Trials, London School of Hygiene & Tropical Medicine (CREATIVE Fellowship)",
-      "url": "/assets/images/capacity/fellowship-clinical-trials.svg",
-      "description": "Ryan is a medical laboratory scientist who coordinates PROMISE laboratory operations across the study clinics and the National Microbiology Reference Laboratory, based at the Biomedical Research and Training Institute. His work focuses on specimen pathways, turnaround times and laboratory data indicators that support decision-making and trial quality. He started his MSc in Clinical Trials at LSHTM in 2026 with a fully funded three-year CREATIVE Fellowship."
     }
   ]
 }
