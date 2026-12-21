@@ -1,6 +1,7 @@
+{% comment %} Home page: the three most recent posts {% endcomment %}
 <article class="post-grid">
-  {% for post in site.posts limit:21 %}
-    <a href="{{ post.url | absolute_URL }}">
+  {% for post in site.posts limit:3 %}
+    <a href="{{ post.url | absolute_url }}">
     <div class="post-item">
       {% if post.coverimage %}
       <img src="{{ post.coverimage }}" class="post-image">
@@ -8,8 +9,10 @@
       <p class="post-description">{{ post.description }}</p>
       {% endif %}
       <p class="post-title">{{ post.title }}<br><span class="post-date">{{ post.date | date: "%-d %B %Y" }}</span></p>
-
     </div>
     </a>
-    {% endfor %}
+  {% endfor %}
 </article>
+<div class="see-more">
+  <a href="{{ '/updates' | absolute_url }}" class="see-more-button">See more updates &rarr;</a>
+</div>

@@ -146,3 +146,25 @@ body:has(.card-toggle:checked)::before {
     font-size: 0.9rem;
   }
 }
+
+.member-institution{
+  margin: 0.25rem 0 0 0;
+  font-size: 0.85rem;
+  color: v.$light-text;
+}
+
+.member-linkedin{
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.linkedin-icon{
+  width: 24px;
+  height: 24px;
+  fill: #0a66c2;
+  transition: 0.2s ease;
+}
+
+.member-linkedin:hover .linkedin-icon{
+  fill: v.$accent-color;
+}

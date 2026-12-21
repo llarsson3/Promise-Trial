@@ -47,3 +47,36 @@
   font-size: v.$font-size-base;
   color: gray;
 }
+
+.update-list{
+  max-width: 900px;
+  margin: 1rem auto 0 auto;
+  line-height: 1.6;
+}
+
+.update-list li{
+  margin-bottom: 0.75rem;
+}
+
+.update-list a:hover{
+  color: v.$accent-color;
+}
+
+.see-more{
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0 2rem 0;
+}
+
+.see-more-button{
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid v.$accent-color;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+}
+
+.see-more-button:hover{
+  background-color: v.$accent-color;
+  color: v.$menu-text;
+}
